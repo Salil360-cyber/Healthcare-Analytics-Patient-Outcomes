@@ -1,0 +1,53 @@
+{
+  "rows": 54966,
+  "raw": 55500,
+  "dups": 534,
+  "neg": 106,
+  "negsum": -53262,
+  "avg": 25594.63,
+  "med": 25593.87,
+  "lo": "Cancer",
+  "hi": "Obesity",
+  "lov": 25205.92,
+  "hiv": 25859.22,
+  "spread": 653,
+  "spreadp": 2.6,
+  "insrange": 219,
+  "admrange": 112,
+  "los": 15.5,
+  "losmed": 15,
+  "loslo": 15.43,
+  "loshi": 15.68,
+  "adm": {
+    "Elective": 18473,
+    "Urgent": 18391,
+    "Emergency": 18102
+  },
+  "bd": 851934,
+  "census": 466.6,
+  "corr": -0.005,
+  "b1": 25721.88,
+  "b4": 25561.59,
+  "tr": {
+    "Abnormal": 33.5,
+    "Normal": 33.3,
+    "Inconclusive": 33.1
+  },
+  "yr2020_23": [
+    10816,
+    11172
+  ],
+  "p": {
+    "Bill differs by medical condition": 0.047,
+    "Bill differs by insurance provider": 0.821,
+    "Bill differs by admission type": 0.717,
+    "Stay differs by medical condition": 0.388,
+    "Stay differs by admission type": 0.135,
+    "Stay differs by age group": 0.292,
+    "Condition and admission type are linked": 0.057
+  },
+  "mn": 116,
+  "mav": 28512.86,
+  "oav": 25588.45,
+  "free": 6.5
+}

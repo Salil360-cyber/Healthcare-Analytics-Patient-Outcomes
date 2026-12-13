@@ -1,0 +1,52 @@
+{
+  "rows_raw": 55500,
+  "rows_clean": 54966,
+  "duplicates_removed": 534,
+  "negative_bills": 106,
+  "avg_bill": 25594.63,
+  "median_bill": 25593.87,
+  "avg_stay": 15.5,
+  "median_stay": 15.0,
+  "admission_type_counts": {
+    "Elective": 18473,
+    "Urgent": 18391,
+    "Emergency": 18102
+  },
+  "bed_days": 851934,
+  "avg_daily_census": 466.6,
+  "avg_bill_by_condition": {
+    "Arthritis": 25542.9,
+    "Asthma": 25685.39,
+    "Cancer": 25205.92,
+    "Diabetes": 25714.33,
+    "Hypertension": 25559.84,
+    "Obesity": 25859.22
+  },
+  "avg_stay_by_condition": {
+    "Arthritis": 15.5,
+    "Asthma": 15.68,
+    "Cancer": 15.5,
+    "Diabetes": 15.43,
+    "Hypertension": 15.44,
+    "Obesity": 15.45
+  },
+  "avg_bill_by_stay_bucket": {
+    "1-7 days": 25721.88,
+    "8-14 days": 25614.91,
+    "15-21 days": 25488.52,
+    "22-30 days": 25561.59
+  },
+  "corr_bill_stay": -0.005,
+  "p_values": {
+    "Bill differs by medical condition": 0.047,
+    "Bill differs by insurance provider": 0.821,
+    "Bill differs by admission type": 0.717,
+    "Stay differs by medical condition": 0.388,
+    "Stay differs by admission type": 0.135,
+    "Stay differs by age group": 0.292,
+    "Condition and admission type are linked": 0.057
+  },
+  "minors_n": 116,
+  "minors_avg_bill": 28512.86,
+  "others_avg_bill": 25588.45
+}
