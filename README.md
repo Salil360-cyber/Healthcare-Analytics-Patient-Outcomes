@@ -5,6 +5,8 @@ trends, correlations and statistical checks, ending in findings and recommendati
 
 ![Overview](figures/01_distributions.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## What was done
 | Step | Result |
 |---|---|
