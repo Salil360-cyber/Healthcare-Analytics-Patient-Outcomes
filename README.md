@@ -10,7 +10,7 @@ trends, correlations and statistical checks, ending in findings and recommendati
 ## What was done
 | Step | Result |
 |---|---|
-| Data check | 55,500 rows, 15 columns, no empty cells, **534 exact duplicate rows**, **108 negative bills**, names with titles (Mr., Dr., MD) and random capital letters, dates stored as text |
+| Data check | 55,500 rows, 15 columns, no empty cells, **534 exact duplicate rows**, **108 negative bills** (106 after removing duplicates), names with titles (Mr., Dr., MD) and random capital letters, dates stored as text |
 | Cleaning | Duplicates removed (54,966 rows left), names standardised, dates converted, **Length of Stay** created, negative bills flagged and left out of billing averages, age groups and an urgent / non-urgent group added |
 | Key metrics | Average bill **25,595**, average stay **15.5 days**, admissions split Elective 33.6% / Urgent 33.5% / Emergency 32.9%, 851,934 bed-days |
 | Trends | About 10,800 to 11,200 admissions in each full year (2020 to 2023), no growth or seasonal pattern |
